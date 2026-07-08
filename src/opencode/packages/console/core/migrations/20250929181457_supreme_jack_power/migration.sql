@@ -1,0 +1,1 @@
+ALTER TABLE `REDACTED` DROP COLUMN `time_joined`;

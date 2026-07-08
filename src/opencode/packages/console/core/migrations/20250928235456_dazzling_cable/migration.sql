@@ -1,0 +1,1 @@
+ALTER TABLE `REDACTED` MODIFY COLUMN `role` enum('admin','member') NOT NULL;
