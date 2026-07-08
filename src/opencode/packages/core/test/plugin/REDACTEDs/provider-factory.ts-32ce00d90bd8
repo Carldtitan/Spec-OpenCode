@@ -1,0 +1,9 @@
+export function createFixtureProvider(options: Record<string, unknown>) {
+  const captured = Object.fromEntries(Object.entries(options))
+  return Object.assign((modelID: REDACTED => ({ modelID, options: captured }), {
+    options: captured,
+    languageModel(modelID: REDACTED {
+      return { modelID, options: captured }
+    },
+  })
+}

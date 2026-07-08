@@ -1,0 +1,149 @@
+[data-component="spec-panel"] {
+  color: var(--v2-text-text-base);
+  background: var(--v2-background-bg-base);
+}
+
+[data-slot="spec-sidebar"],
+[data-slot="spec-ticket-sidebar"] {
+  background: var(--v2-background-bg-deep);
+}
+
+[data-slot="spec-panel-header"],
+[data-slot="spec-section-header"],
+[data-slot="spec-sidebar-header"] {
+  background: var(--v2-background-bg-base);
+  border-color: var(--v2-border-border-muted);
+}
+
+[data-slot="spec-list-item"],
+[data-slot="spec-stage-tab"],
+[data-slot="spec-source-tab"] {
+  color: var(--v2-text-text-muted);
+  border-radius: 6px;
+  transition:
+    background-color 120ms ease-in-out,
+    color 120ms ease-in-out,
+    box-shadow 120ms ease-in-out;
+}
+
+[data-slot="spec-list-item"]:hover,
+[data-slot="spec-stage-tab"]:hover,
+[data-slot="spec-source-tab"]:hover {
+  color: var(--v2-text-text-base);
+  background: var(--v2-overlay-simple-overlay-hover);
+}
+
+[data-slot="spec-list-item"][data-active="true"],
+[data-slot="spec-stage-tab"][data-active="true"],
+[data-slot="spec-source-tab"][data-active="true"] {
+  color: var(--v2-text-text-base);
+  background: var(--v2-background-bg-layer-02);
+  box-shadow: inset 0 0 0 0.5px var(--v2-border-border-base);
+}
+
+[data-slot="spec-card"] {
+  background: var(--v2-background-bg-layer-01);
+  border: 1px solid var(--v2-border-border-muted);
+  border-radius: 8px;
+}
+
+[data-slot="spec-card"]:hover {
+  border-color: var(--v2-border-border-base);
+}
+
+[data-slot="spec-tag"] {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+  border-radius: 4px;
+  border: 0.5px solid var(--v2-border-border-base);
+  background: var(--v2-background-bg-layer-02);
+  color: var(--v2-text-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-slot="spec-tag"][data-tone="success"],
+[data-slot="spec-issue"][data-tone="success"] {
+  border-color: var(--v2-state-border-success);
+  background: var(--v2-state-bg-success);
+  color: var(--v2-state-fg-success);
+}
+
+[data-slot="spec-tag"][data-tone="warning"],
+[data-slot="spec-issue"][data-tone="warning"] {
+  border-color: var(--v2-state-border-warning);
+  background: var(--v2-state-bg-warning);
+  color: var(--v2-state-fg-warning);
+}
+
+[data-slot="spec-tag"][data-tone="danger"],
+[data-slot="spec-issue"][data-tone="danger"] {
+  border-color: var(--v2-state-border-danger);
+  background: var(--v2-state-bg-danger);
+  color: var(--v2-state-fg-danger);
+}
+
+[data-slot="spec-tag"][data-tone="info"] {
+  border-color: var(--v2-state-border-info);
+  background: var(--v2-state-bg-info);
+  color: var(--v2-state-fg-info);
+}
+
+[data-slot="spec-issue"] {
+  border-radius: 6px;
+  border: 1px solid var(--v2-border-border-muted);
+}
+
+[data-slot="spec-editor"] {
+  border-color: var(--v2-border-border-muted);
+  background: var(--v2-background-bg-layer-01);
+}
+
+[data-slot="spec-editor"] .cm-gutters {
+  color: var(--v2-text-text-faint);
+  background: var(--v2-background-bg-layer-02);
+  border-right-color: var(--v2-border-border-muted);
+}
+
+[data-slot="spec-editor"] .cm-activeLine,
+[data-slot="spec-editor"] .cm-activeLineGutter {
+  background: var(--v2-overlay-simple-overlay-hover);
+}
+
+[data-slot="spec-diff"] {
+  background: var(--v2-background-bg-layer-01);
+}
+
+[data-slot="spec-diff-line"][data-change="added"] {
+  color: var(--v2-state-fg-success);
+  background: var(--v2-state-bg-success);
+}
+
+[data-slot="spec-diff-line"][data-change="removed"] {
+  color: var(--v2-state-fg-danger);
+  background: var(--v2-state-bg-danger);
+}
+
+[data-slot="spec-dialog-scrim"] {
+  background: var(--v2-overlay-simple-overlay-scrim);
+}
+
+[data-slot="spec-dialog"] {
+  background: var(--v2-background-bg-base);
+  box-shadow: var(--v2-elevation-overlay);
+}
+
+[data-slot="spec-input"],
+[data-slot="spec-textarea"] {
+  border: 1px solid var(--v2-border-border-muted);
+  background: var(--v2-background-bg-layer-01);
+  color: var(--v2-text-text-base);
+}
+
+[data-slot="spec-input"]:focus,
+[data-slot="spec-textarea"]:focus,
+[data-slot="spec-editor"]:focus-within {
+  border-color: var(--v2-border-border-focus);
+  outline: none;
+}
